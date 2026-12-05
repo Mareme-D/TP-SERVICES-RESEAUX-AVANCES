@@ -1,4 +1,4 @@
-```markdown
+````markdown
 <div align="center">
 
   <h1>SERVICES RÉSEAUX AVANCÉS</h1>
@@ -43,7 +43,7 @@
 
 Ce dépôt regroupe trois travaux pratiques réalisés dans le cadre du module **Services Réseaux Avancés**, en Licence 3 Génie Logiciel et Systèmes d'Information à l'École Supérieure Polytechnique de Dakar.
 
-Les travaux ont été réalisés sous l'encadrement de **M. Keba GUEYE**.
+Les travaux ont été réalisés sous l'encadrement du **Dr Keba GUEYE**.
 
 Chaque TP présente les manipulations effectuées, les configurations mises en place, les tests réalisés ainsi que les résultats obtenus, accompagnés d'un compte rendu au format PDF.
 
@@ -67,7 +67,7 @@ Configuration du protocole Remote Desktop Protocol (RDP) pour accéder à distan
 
 ### TP 03 — Configuration et utilisation de SSH
 
-Mise en place et utilisation du protocole SSH pour l'administration à distance sécurisée des systèmes, l'authentification par clés RSA et la création de tunnels SSH.
+Mise en place et utilisation du protocole SSH pour l'administration à distance sécurisée des systèmes, l'authentification par clés RSA et la création de tunnels SSH, dont un tunnel vers MariaDB.
 
 **Travail réalisé en binôme avec Marie GUEYE.**
 
@@ -112,8 +112,6 @@ Mise en place et utilisation du protocole SSH pour l'administration à distance 
 
 Ce dépôt est partagé à des fins pédagogiques.
 
-Toute réutilisation ou reproduction de son contenu doit mentionner son auteure et la source originale.
-
 ---
 
 <div align="center">
@@ -122,14 +120,10 @@ Toute réutilisation ou reproduction de son contenu doit mentionner son auteure 
 
   <strong>© 2026–2027 — Yaye Mareme DIOP</strong>
 
-  <p>
-    Travaux réalisés dans le cadre du module<br>
-    <strong>Services Réseaux Avancés</strong><br>
-    sous l'encadrement de <strong>M. Keba GUEYE</strong>.
-  </p>
-
+  <br>
+  <em>Travaux réalisés dans le cadre du module Services Réseaux Avancés</em>
+  <br>
   <em>École Supérieure Polytechnique — UCAD</em>
 
 </div>
-```
-
+````
