@@ -1,4 +1,4 @@
-````markdown
+
 <div align="center">
 
   <h1>SERVICES RÉSEAUX AVANCÉS</h1>
@@ -126,4 +126,3 @@ Ce dépôt est partagé à des fins pédagogiques.
   <em>École Supérieure Polytechnique — UCAD</em>
 
 </div>
-````
